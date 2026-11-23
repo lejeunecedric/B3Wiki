@@ -1,7 +1,11 @@
 #!/usr/bin/env python3
 """B3Wiki lint — run from repo root: python3 scripts/lint.py
-Checks: broken wikilinks, orphans, index completeness, frontmatter,
-tags vs SCHEMA taxonomy, entity folder discipline, non-English pages."""
+Checks: broken links, orphans, index completeness, frontmatter,
+tags vs SCHEMA taxonomy, entity folder discipline, non-English pages.
+
+Since the OKF v0.3 conversion (2026-11-20) pages link via markdown
+bundle-root paths — [Text](/entities/players/slug.md) — alongside the
+legacy [[slug]] wikilinks; both are counted here."""
 import os, re, sys
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -27,16 +31,28 @@ for sub in ["entities", "concepts", "comparisons", "queries"]:
                 slugs.add(f[:-3])
 
 nonword = re.compile(r"\b(le|la|les|des|une|un|et|der|die|das|und|het|een)\b", re.I)
+# links: legacy [[slug]] wikilinks + OKF markdown bundle-path links (/x/y/slug.md)
+WIKILINK = re.compile(r"\[\[([^\]|#]+)")
+PATHLINK = re.compile(r"\]\(/[A-Za-z0-9_/-]*?([A-Za-z0-9-]+)\.md[\)#]?")
+LITERAL_WIKILINKS = ("AGENTS.md", "OKF-MAPPING.md")  # docs quoting [[slug]] as an example
+IGNORE_SLUGS = ("wikilinks", "page-a", "page-b", "...", "slug")
+ROOT_FILES = ("index", "log")  # reserved bundle-root pages linkable as /index.md, /log.md
+
+def extract_links(txt, fname):
+    out = [l.split("/")[-1] for l in WIKILINK.findall(txt)]
+    if fname not in LITERAL_WIKILINKS:
+        out += PATHLINK.findall(txt)
+    return out
+
 for root, _, fs in os.walk(R):
     if ".git" in root: continue
     for f in fs:
         if not f.endswith(".md") or f == "_index.md": continue
         p = os.path.join(root, f); rel = os.path.relpath(p, R)
         txt = open(p, encoding="utf-8", errors="replace").read()
-        links = [l.split("/")[-1] for l in re.findall(r"\[\[([^\]|#]+)", txt)]
-        if f == "AGENTS.md": links = [l for l in links if l != "slug"]  # [[slug]] is a literal example
+        links = extract_links(txt, f)
         for l in links:
-            if l in ("wikilinks", "page-a", "page-b", "..."): continue
+            if l in IGNORE_SLUGS or l in ROOT_FILES: continue
             if l not in slugs: issues.append(f"BROKEN  {rel}: [[{l}]]")
         # frontmatter check for wiki pages
         top = rel.split(os.sep)[0]
@@ -44,7 +60,12 @@ for root, _, fs in os.walk(R):
             m = re.match(r"^---\n(.*?)\n---\n", txt, re.S)
             if not m: issues.append(f"FRONT   {rel}: missing frontmatter"); continue
             fm = m.group(1)
-            for field in ("title:", "created:", "updated:", "type:", "tags:", "sources:"):
+            # entities/references/* are standing source directories (AGENTS.md §1);
+            # their frontmatter lists no ingested sources: field
+            required = ("title:", "created:", "updated:", "type:", "tags:")
+            if not rel.startswith("entities/references"):
+                required += ("sources:",)
+            for field in required:
                 if field not in fm: issues.append(f"FRONT   {rel}: missing {field[:-1]}")
             tm = re.search(r"tags: \[(.*?)\]", fm)
             if tm:
@@ -64,16 +85,15 @@ for root, _, fs in os.walk(R):
             if nonword.search(txt) and f not in ("README.md",):
                 hits = ", ".join(sorted({w.lower() for w in nonword.findall(txt)})[:5])
                 print(f"warn LANG? {rel}: possible non-English words: {hits}")
-        # orphan + inbound
-        for l in set(links):
-            pass
+        # orphan + inbound (legacy dead code removed — inbound pass below)
+        pass
 inbound = {s: 0 for s in slugs}
 for root, _, fs in os.walk(R):
     if ".git" in root: continue
     for f in fs:
-        if f.endswith(".md") and f != "_index.md" and f not in ("SCHEMA.md", "log.md"):
+        if f.endswith(".md") and f != "_index.md" and f not in ("SCHEMA.md", "log.md", "OKF-MAPPING.md"):
             txt = open(os.path.join(root, f), encoding="utf-8", errors="replace").read()
-            for l in re.findall(r"\[\[([^\]|#]+)", txt):
+            for l in extract_links(txt, f):
                 l = l.split("/")[-1]
                 if l in inbound and l not in (f[:-3],): inbound[l] += 1
 for s, n in inbound.items():

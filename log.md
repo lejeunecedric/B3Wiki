@@ -4,6 +4,15 @@
 > Format: `## YYYY-MM-DD` headings, most recent first (OKF §9).
 
 
+## 2026-11-23
+
+* **Ingest**: Shirley Scott (2 new sources)
+  - Ingested raw/articles/wikipedia-shirley-scott.md (Wikipedia) and raw/articles/npr-shirley-scott-queen-of-organ.md (NPR Jazz Night in America, 2015-10-29 — Ortlieb's Jazzhaus mentorship); sha256 verified under the body.lstrip() convention.
+  - Created entities/players/shirley-scott.md — Philadelphia "Queen of the Organ" (1934–2002); born/died in frontmatter from the sources. Cross-linked from queries/b3-beyond-jimmy-smith.md (soul-jazz legion) and index.md (Players, total 86 → 87).
+  - Resolves the "Shirley Scott" below-threshold note from the 2026-10-26 entity-extraction pass (now 2 dedicated sources).
+  - scripts/lint.py updated for the OKF v0.3 house style: counts markdown bundle-path links ([Text](/entities/x/slug.md)) alongside legacy [[wikilinks]]; root /index.md & /log.md allowed as link targets; OKF-MAPPING.md treated as literal-example doc; entities/references/* exempt from the required `sources:` field. Was reporting 90 stale false issues post-migration; now clean.
+  - Lint: 0 issues (87 wiki pages; 4 known LANG false positives). okflint: 0 errors, 0 warnings.
+
 ## 2026-11-20
 
 * **Update**: OKF v0.3 conformance pass (full bundle re-conversion)

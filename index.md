@@ -9,7 +9,7 @@ license: CC-BY-SA-4.0
 
 > Content catalog. Every wiki page listed under its type with a one-line summary.
 > Read this first to find relevant pages for any query.
-> Last updated: 2026-11-16 | Total pages: 86
+> Last updated: 2026-11-23 | Total pages: 87
 
 ## Entities
 
@@ -48,6 +48,7 @@ license: CC-BY-SA-4.0
 - [Richard "Groove" Holmes](/entities/players/richard-groove-holmes.md) — Soul-jazz organist who converted Jimmy McGriff to the organ; Groove Merchant veteran.
 - [Charles Earland](/entities/players/charles-earland.md) — Philadelphia soul-jazz organist (1941–1999), "The Mighty Burner"; saxophonist-turned-organist from McGriff's combo, Prestige run and 1978 disco hit.
 - [Larry Young](/entities/players/larry-young.md) — Newark modal innovator (1940–1978); the Coltrane-of-the-organ counter-branch of the soul-jazz legion, Blue Note's *Unity* and Tony Williams Lifetime.
+- [Shirley Scott](/entities/players/shirley-scott.md) — Philadelphia "Queen of the Organ" (1934–2002); Prestige/Impulse bandleader, Stanley Turrentine's duo partner, Ortlieb's Jazzhaus mentor.
 
 ### Bands
 <!-- Organ-led bands (acid-jazz/revival scene and beyond). -->
