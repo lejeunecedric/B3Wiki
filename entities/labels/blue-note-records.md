@@ -42,7 +42,7 @@ Two decades later, Blue Note's 1968–70 "soul-jazz to funk" roster kept the tor
 
 - [Jimmy Smith](/entities/players/jimmy-smith.md) — *The Sermon!*, *Back at the Chicken Shack*, *Midnight Special*: the blueprint of the organ trio[^wikipedia-jimmy-smith]
 - [Dr. Lonnie Smith](/entities/players/dr-lonnie-smith.md) — late-60s funk organ session era; 21st-century Blue Note comeback[^wikipedia-dr-lonnie-smith]
-- Related soul-jazz organists on the label and its era: Baby Face Willette, Big John Patton, Reuben Wilson
+- Related soul-jazz organists on the label and its era: Baby Face Willette, ["Big" John Patton](/entities/players/big-john-patton.md), [Reuben Wilson](/entities/players/reuben-wilson.md)
 
 ## External links
 

@@ -31,7 +31,7 @@ founded: 1971
 
 ## Why it matters to the Hammond story
 
-Groove Merchant is a *second act* label for the soul-jazz organ greats who aged out of the Blue Note system: its roster lists **Jimmy McGriff**, **Lonnie Smith**, Groove Holmes, Reuben Wilson, O'Donel Levy and "Giants of the Organ" live compilations alongside Chick Corea, Buddy Rich and Lionel Hampton.[^wikipedia-groove-merchant]
+Groove Merchant is a *second act* label for the soul-jazz organ greats who aged out of the Blue Note system: its roster lists **Jimmy McGriff**, **Lonnie Smith**, Groove Holmes, [Reuben Wilson](/entities/players/reuben-wilson.md), O'Donel Levy and "Giants of the Organ" live compilations alongside Chick Corea, Buddy Rich and Lionel Hampton.[^wikipedia-groove-merchant]
 
 - [Jimmy McGriff](/entities/players/jimmy-mcgriff.md) cut a run of fatback organ LPs here (*Fly Dude*, *Let's Stay Together*, compiled on *Flyin' Time*)[^wikipedia-groove-merchant][^wikipedia-jimmy-mcgriff]
 - [Dr. Lonnie Smith](/entities/players/dr-lonnie-smith.md) recorded for Groove Merchant in the early 1970s between his Blue Note and CTI-era work[^wikipedia-dr-lonnie-smith]

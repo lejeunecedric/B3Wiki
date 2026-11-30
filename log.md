@@ -3,6 +3,16 @@
 > Reverse-chronological record of all wiki actions (newest first).
 > Format: `## YYYY-MM-DD` headings, most recent first (OKF §9).
 
+## 2026-11-30
+
+* **Ingest**: Reuben Wilson + Big John Patton (2 new sources)
+  - Ingested raw/articles/wikipedia-reuben-wilson.md (sha256 5eec358f…, oldid 1298067156) and raw/articles/wikipedia-john-patton.md (sha256 be8da835…, oldid 1362968542); hashes verified under the body.lstrip() convention.
+  - Cross-checked both articles' key dates against their own cited references before writing: NPR obituary (Wilson, 2023-06-05: born April 9, 1935 Mounds OK; died May 26, 2023 Harlem, lung cancer, aged 88) and AllMusic bio (Patton: July 12, 1935 Kansas City – March 19, 2002 Montclair NJ).
+  - Created entities/players/reuben-wilson.md — Blue Note run 1968–71 (*On Broadway* → *Set Us Free*), Groove Merchant/Cadet second acts, *Got to Get Your Own* (1975), 1990s revival via hip-hop sampling (Nas's "Memory Lane") and UK acid-jazz DJs; born/died in frontmatter.
+  - Created entities/players/big-john-patton.md — Lloyd Price R&B apprenticeship (1954–59) → organ trio 1959 → Ike Quebec/Grant Green Blue Note run (*Along Came John* 1963 → *Accent on the Blues* 1969), John Zorn comeback, UK acid-jazz embrace; born/died in frontmatter. Both resolve below-threshold marks from the 2026-10-26 entity-extraction pass (each now 2 sources: dedicated Wikipedia article + prior vinyldiscovery roster citation).
+  - Files updated: queries/b3-beyond-jimmy-smith.md (channel-1 wikilinks for Patton & Wilson, open-threads note, updated → 2026-11-30), entities/labels/blue-note-records.md (Patton + Wilson wikilinks), entities/labels/groove-merchant.md (Wilson wikilink), index.md (Players +2, total 87 → 89).
+  - Lint: 0 issues (89 wiki pages; 4 known LANG false positives).
+
 
 ## 2026-11-23
 

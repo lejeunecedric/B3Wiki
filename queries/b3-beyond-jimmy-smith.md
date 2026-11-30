@@ -30,9 +30,9 @@ sources:
   last_modified: '2026-10-20T00:00:00Z'
 generated:
   by: process:b3wiki-agent
-  at: '2026-11-16T00:00:00Z'
+  at: '2026-11-30T00:00:00Z'
 created: 2026-10-20
-updated: 2026-11-16
+updated: 2026-11-30
 confidence: medium
 ---
 
@@ -42,7 +42,7 @@ confidence: medium
 
 ## Answer
 
-**1. The soul-jazz legion (jazz's mainstream, 1960s–70s).** Smith's impact was compared to Charlie Christian on guitar or Charlie Parker on sax: a legion of younger players — Charles Earland, Richard "Groove" Holmes, Jack McDuff, Don Patterson, "Big" John Patton, Sonny Phillips, Freddie Roach, [Shirley Scott](/entities/players/shirley-scott.md), Johnny "Hammond" Smith, Lonnie Smith, Reuben Wilson, [Larry Young](/entities/players/larry-young.md), [Jimmy McGriff](/entities/players/jimmy-mcgriff.md) — created a golden age of soul jazz, hard bop seasoned with blues, gospel and R&B.[^vinyldiscovery-organ-jazz-soul-jazz][^wikipedia-dr-lonnie-smith] Collector and forum discussion (organissimo BFT-66 blindfold test, see raw/forums/organissimo-bft66-hammond-b3.md) stresses the deep bench beyond the famous names — e.g. Charles Kynard's Pacific Jazz dates, and modern organ-trio players like Craig Kastelnik deliberately avoiding soul-jazz clichés.[^organissimo-bft66-hammond-b3]
+**1. The soul-jazz legion (jazz's mainstream, 1960s–70s).** Smith's impact was compared to Charlie Christian on guitar or Charlie Parker on sax: a legion of younger players — Charles Earland, Richard "Groove" Holmes, Jack McDuff, Don Patterson, "Big" [John Patton](/entities/players/big-john-patton.md), Sonny Phillips, Freddie Roach, [Shirley Scott](/entities/players/shirley-scott.md), Johnny "Hammond" Smith, Lonnie Smith, [Reuben Wilson](/entities/players/reuben-wilson.md), [Larry Young](/entities/players/larry-young.md), [Jimmy McGriff](/entities/players/jimmy-mcgriff.md) — created a golden age of soul jazz, hard bop seasoned with blues, gospel and R&B.[^vinyldiscovery-organ-jazz-soul-jazz][^wikipedia-dr-lonnie-smith] Collector and forum discussion (organissimo BFT-66 blindfold test, see raw/forums/organissimo-bft66-hammond-b3.md) stresses the deep bench beyond the famous names — e.g. Charles Kynard's Pacific Jazz dates, and modern organ-trio players like Craig Kastelnik deliberately avoiding soul-jazz clichés.[^organissimo-bft66-hammond-b3]
 
 **2. Rock (British wing, late 1960s).** [Jon Lord](/entities/players/jon-lord.md) absorbed the same American R&B-organ records (Wild Bill Davis, Smith, McGriff's "All About My Girl", McDuff's "Rock Candy") through the B-3/C-3 + [Leslie](/entities/instruments/leslie-speaker.md) rig and pushed it into hard rock and proto-heavy-metal with Deep Purple, while fusing it with his classical training.[^wikipedia-jon-lord] [Brian Auger](/entities/players/brian-auger.md) took the same instrument into jazz-rock, soul-rock and fusion.[^wikipedia-brian-auger]
 
@@ -60,6 +60,7 @@ The B-3's spread beyond Smith ran along four channels, all traceable to his temp
 - The gospel lineage now has its own query page: [The Gospel Lineage of the Hammond Organ](/queries/hammond-gospel-lineage.md) (2026-11-02). The clonewheel transition now has its own query page too: [How did clonewheels take over from the tonewheel Hammond?](/queries/clonewheel-transition.md) (2026-11-09).
 
 - [Larry Young](/entities/players/larry-young.md) has a page (2026-11-16: Wikipedia + AllMusic pass) — the modal/fusion counter-branch of the soul-jazz legion.
+- Two more legion names now have pages (2026-11-30: dedicated Wikipedia source each): [Big John Patton](/entities/players/big-john-patton.md) and [Reuben Wilson](/entities/players/reuben-wilson.md).
 
 ## Related
 - [Jimmy Smith](/entities/players/jimmy-smith.md) — the starting point of every channel above
