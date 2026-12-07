@@ -9,7 +9,7 @@ license: CC-BY-SA-4.0
 
 > Content catalog. Every wiki page listed under its type with a one-line summary.
 > Read this first to find relevant pages for any query.
-> Last updated: 2026-11-30 | Total pages: 89
+> Last updated: 2026-12-07 | Total pages: 91
 
 ## Entities
 
@@ -44,6 +44,8 @@ license: CC-BY-SA-4.0
 - [Keith Emerson](/entities/players/keith-emerson.md) — The Nice/ELP keyboardist (1944–2016) who made the abused Hammond a rock lead instrument; born of Jack McDuff's "Rock Candy".
 - [Gregg Rolie](/entities/players/gregg-rolie.md) — Santana founder-vocalist (b. 1947); B-3 in call-and-response with Carlos Santana's guitar, later Journey.
 - ["Brother" Jack McDuff](/entities/players/jack-mcduff.md) — Soul-jazz organist who switched from piano to Hammond in the 1950s; turned Keith Emerson onto the B-3.
+- [Johnny "Hammond" Smith](/entities/players/johnny-hammond-smith.md) — Louisville soul-jazz/hard bop organist (1933–1997); Prestige veteran whose nickname was the instrument, later Mizell Brothers funk (*Gears*, 1975) and a breakbeat/hip-hop afterlife.
+- [Larry Goldings](/entities/players/larry-goldings.md) — Boston-born organist (b. 1968); the modern trio mainstream with Peter Bernstein and Bill Stewart, DownBeat Organist of the Year 2024–2026.
 - [Don Patterson](/entities/players/don-patterson.md) — Post-Smith Prestige-label soul-jazz organist; Don Patterson Trio, Satisfaction! (1965).
 - [Richard "Groove" Holmes](/entities/players/richard-groove-holmes.md) — Soul-jazz organist who converted Jimmy McGriff to the organ; Groove Merchant veteran.
 - [Charles Earland](/entities/players/charles-earland.md) — Philadelphia soul-jazz organist (1941–1999), "The Mighty Burner"; saxophonist-turned-organist from McGriff's combo, Prestige run and 1978 disco hit.

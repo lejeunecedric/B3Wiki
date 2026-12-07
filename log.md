@@ -233,3 +233,14 @@
   - NEW RELEASES = records newly found in the references of the week (album pages updated this week), written up from the album pages
   - Removed Back pages section entirely (no wiki housekeeping in an external newsletter)
   - Regenerated 261020 issue
+## [2026-12-07] ingest | Larry Goldings + Johnny "Hammond" Smith (Wikipedia)
+* **Ingest**: 2 new sources
+  - raw/articles/wikipedia-larry-goldings.md, raw/articles/wikipedia-johnny-hammond-smith.md (sha256 of body.lstrip(), convention-consistent)
+* **Create**: 2 player pages
+  - players/larry-goldings.md — modern trio mainstream (Bernstein/Stewart trio, NPR channel-4 voice; born 1968-08-28 from source); cross-links Jimmy Smith, Larry Young, Shirley Scott, Jack McDuff, B-3, percussion, clonewheel
+  - players/johnny-hammond-smith.md — soul-jazz legion (born 1933-12-16, died 1997-06-04 from source); Prestige 1960s, CTI/Kudu, Mizell Brothers (Gears 1975), breakbeat/hip-hop afterlife
+  - Both resolve long-standing roster mentions on queries/b3-beyond-jimmy-smith.md (channels 1 & 4)
+* **Updated**: index.md (+2 entries, 89 → 91), queries/b3-beyond-jimmy-smith.md (open threads)
+* **Lint**: see next entry
+## [2026-12-07] lint | 4 issues found, fixed
+* TAG fixes: [person, music] per taxonomy on both new player pages. Re-run: 0 issues (91 wiki pages; 4 LANG warnings are known false positives).

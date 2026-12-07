@@ -61,6 +61,7 @@ The B-3's spread beyond Smith ran along four channels, all traceable to his temp
 
 - [Larry Young](/entities/players/larry-young.md) has a page (2026-11-16: Wikipedia + AllMusic pass) — the modal/fusion counter-branch of the soul-jazz legion.
 - Two more legion names now have pages (2026-11-30: dedicated Wikipedia source each): [Big John Patton](/entities/players/big-john-patton.md) and [Reuben Wilson](/entities/players/reuben-wilson.md).
+- 2026-12-07: [Johnny "Hammond" Smith](/entities/players/johnny-hammond-smith.md) (channel 1) and [Larry Goldings](/entities/players/larry-goldings.md) (channel 4) now have pages — the NPR quoted voice of the modern trio mainstream. Still page-less from the legion roster: Sonny Phillips, Freddie Roach, Charles Kynard (below threshold unless a dedicated source turns up).
 
 ## Related
 - [Jimmy Smith](/entities/players/jimmy-smith.md) — the starting point of every channel above
